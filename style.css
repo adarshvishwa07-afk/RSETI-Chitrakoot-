@@ -154,3 +154,13 @@ footer {
 .course-details li {
   line-height: 1.7;
 }
+.course-count {
+  color: #1765a0;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  margin: 15px 0;
+  padding: 12px;
+  background: #eaf4fc;
+  border-radius: 8px;
+}
