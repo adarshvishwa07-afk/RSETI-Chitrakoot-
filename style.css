@@ -132,3 +132,25 @@ footer {
 .course-card p {
   line-height: 1.6;
 }
+.course-card summary span {
+  display: block;
+  font-size: 13px;
+  color: #2875b9;
+  margin-top: 6px;
+}
+
+.course-details {
+  margin-top: 18px;
+  padding-top: 12px;
+  border-top: 1px solid #ddd;
+}
+
+.course-details h3 {
+  color: #1765a0;
+  margin-top: 20px;
+}
+
+.course-details p,
+.course-details li {
+  line-height: 1.7;
+}
