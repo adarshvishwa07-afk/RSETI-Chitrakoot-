@@ -37,10 +37,148 @@
             <p>यहाँ संस्थान का परिचय दिया जाएगा।</p>
         </section>
 
-        <section id="courses">
-            <h2>Our Courses</h2>
-            <p>यहाँ प्रशिक्षण कोर्स की जानकारी मिलेगी।</p>
-        </section>
+        
+<section id="courses" class="courses-section">
+  <h2>हमारे प्रशिक्षण कोर्स</h2>
+  <p>Our Training Courses</p>
+
+  <input
+    type="text"
+    id="courseSearch"
+    placeholder="कोर्स का नाम खोजें / Search course..."
+    onkeyup="searchCourses()"
+    style="width:90%;max-width:450px;padding:12px;margin:15px 0;border:1px solid #ccc;border-radius:8px;"
+  >
+
+  <div class="course-list" id="courseList">
+
+    <details class="course-card">
+      <summary>1. ब्यूटी पार्लर मैनेजमेंट — 30 दिन</summary>
+      <p><b>English:</b> Beauty Parlour Management</p>
+      <p>ब्यूटी पार्लर से जुड़े सामान्य काम और व्यवसाय की जानकारी।</p>
+      <p><b>अवधि:</b> 30 दिन</p>
+    </details>
+
+    <details class="course-card">
+      <summary>2. एयर कंडीशन एवं रेफ्रिजरेशन — 30 दिन</summary>
+      <p><b>English:</b> Air Conditioning & Refrigeration</p>
+      <p>AC और रेफ्रिजरेशन से जुड़े कामों की जानकारी।</p>
+      <p><b>अवधि:</b> 30 दिन</p>
+    </details>
+
+    <details class="course-card">
+      <summary>3. सिलाई (महिलाओं के लिए) — 30 दिन</summary>
+      <p><b>English:</b> Tailoring for Women</p>
+      <p>सिलाई और कपड़ों से जुड़े कामों की जानकारी।</p>
+      <p><b>अवधि:</b> 30 दिन</p>
+    </details>
+
+    <details class="course-card">
+      <summary>4. मोबाइल रिपेयर्स एवं सर्विस — 30 दिन</summary>
+      <p><b>English:</b> Cellphone Repairs & Service</p>
+      <p>मोबाइल रिपेयरिंग और सर्विस से जुड़ी जानकारी।</p>
+      <p><b>अवधि:</b> 30 दिन</p>
+    </details>
+
+    <details class="course-card">
+      <summary>5. हाउस वायरिंग — 30 दिन</summary>
+      <p><b>English:</b> House Wiring</p>
+      <p>घरों की वायरिंग से जुड़े कामों की जानकारी।</p>
+      <p><b>अवधि:</b> 30 दिन</p>
+    </details>
+
+    <details class="course-card">
+      <summary>6. जूट प्रोडक्ट उद्यमी — 13 दिन</summary>
+      <p><b>English:</b> Jute Product Entrepreneur</p>
+      <p>जूट उत्पाद बनाने और व्यवसाय की जानकारी।</p>
+      <p><b>अवधि:</b> 13 दिन</p>
+    </details>
+
+    <details class="course-card">
+      <summary>7. फोटोग्राफी एवं वीडियोग्राफी — 30 दिन</summary>
+      <p><b>English:</b> Photography & Videography</p>
+      <p>फोटो और वीडियो बनाने से जुड़ी जानकारी।</p>
+      <p><b>अवधि:</b> 30 दिन</p>
+    </details>
+
+    <details class="course-card">
+      <summary>8. प्लम्बिंग एवं सैनिटरी वर्क्स — 30 दिन</summary>
+      <p><b>English:</b> Plumbing & Sanitary Works</p>
+      <p>प्लम्बिंग और सैनिटरी कामों की जानकारी।</p>
+      <p><b>अवधि:</b> 30 दिन</p>
+    </details>
+
+    <details class="course-card">
+      <summary>9. डेयरी फार्मिंग एवं वर्मी कम्पोस्ट — 10 दिन</summary>
+      <p><b>English:</b> Dairy Farming & Vermicompost Making</p>
+      <p>डेयरी और वर्मी कम्पोस्ट से जुड़े कामों की जानकारी।</p>
+      <p><b>अवधि:</b> 10 दिन</p>
+    </details>
+
+    <details class="course-card">
+      <summary>10. LMV मोटर ड्राइविंग — 30 दिन</summary>
+      <p><b>English:</b> LMV Motor Driving</p>
+      <p>हल्के मोटर वाहनों की ड्राइविंग से जुड़ी जानकारी।</p>
+      <p><b>अवधि:</b> 30 दिन</p>
+    </details>
+
+    <details class="course-card">
+      <summary>11. टू व्हीलर रिपेयरिंग — 30 दिन</summary>
+      <p><b>English:</b> Two-Wheeler Repairing</p>
+      <p>मोटरसाइकिल और दोपहिया वाहनों की मरम्मत की जानकारी।</p>
+      <p><b>अवधि:</b> 30 दिन</p>
+    </details>
+
+    <details class="course-card">
+      <summary>12. बकरी / मुर्गी पालन — 10 दिन</summary>
+      <p><b>English:</b> Goat / Poultry Farming</p>
+      <p>बकरी और मुर्गी पालन से जुड़े कामों की जानकारी।</p>
+      <p><b>अवधि:</b> 10 दिन</p>
+    </details>
+
+    <details class="course-card">
+      <summary>13. फास्ट फूड उद्यमी स्टाल — 10 दिन</summary>
+      <p><b>English:</b> Fast Food Entrepreneur Stall</p>
+      <p>फास्ट फूड स्टॉल शुरू करने और व्यवसाय की जानकारी।</p>
+      <p><b>अवधि:</b> 10 दिन</p>
+    </details>
+
+    <details class="course-card">
+      <summary>14. मशरूम कल्टीवेशन — 10 दिन</summary>
+      <p><b>English:</b> Mushroom Cultivation</p>
+      <p>मशरूम की खेती से जुड़ी जानकारी।</p>
+      <p><b>अवधि:</b> 10 दिन</p>
+    </details>
+
+    <details class="course-card">
+      <summary>15. सॉफ्ट टॉय मेकर एवं सेलर — 13 दिन</summary>
+      <p><b>English:</b> Soft Toy Maker & Seller</p>
+      <p>सॉफ्ट टॉय बनाने और बेचने से जुड़ी जानकारी।</p>
+      <p><b>अवधि:</b> 13 दिन</p>
+    </details>
+
+  </div>
+  <p id="noCourse" style="display:none;">कोई कोर्स नहीं मिला।</p>
+</section>
+
+<script>
+function searchCourses() {
+  let input = document.getElementById("courseSearch")
+    .value.toLowerCase();
+
+  let cards = document.querySelectorAll(".course-card");
+  let found = 0;
+
+  cards.forEach(function(card) {
+    let match = card.innerText.toLowerCase().includes(input);
+    card.style.display = match ? "block" : "none";
+    if (match) found++;
+  });
+
+  document.getElementById("noCourse").style.display =
+    found === 0 ? "block" : "none";
+}
+</script>
 
         <section id="gallery">
             <h2>Photo Gallery</h2>
