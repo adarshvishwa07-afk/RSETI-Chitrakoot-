@@ -38,9 +38,15 @@
         </section>
 
         
+
 <section id="courses" class="courses-section">
   <h2>हमारे प्रशिक्षण कोर्स</h2>
   <p>Our Training Courses</p>
+
+  <div class="course-count">
+    Total Courses: 18
+  </div>
+  
 
   <input
     type="text"
