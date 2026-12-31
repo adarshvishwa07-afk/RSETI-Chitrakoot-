@@ -47,11 +47,80 @@
             <p>यहाँ संस्थान की तस्वीरें दिखाई जाएँगी।</p>
         </section>
 
-        <section id="contact">
-            <h2>Contact Us</h2>
-            <p>यहाँ संपर्क की सत्यापित जानकारी मिलेगी।</p>
-        </section>
-    </main>
+        
+<section id="contact">
+    <h2>Contact Us / संपर्क करें</h2>
+
+    <h3>RSETI Chitrakoot</h3>
+
+    <p>
+        Village Bhanga, Post Shivrampur,
+        Banda Road, Near ITI College,
+        Chitrakoot, Uttar Pradesh - 210205
+    </p>
+
+    <p>
+        Email:
+        <a href="mailto:rsetichitrakoot@gmail.com">
+            rsetichitrakoot@gmail.com
+        </a>
+    </p>
+
+    <p>Office: 05198-236468</p>
+
+    <p>
+        <a href="https://www.google.com/maps/search/?api=1&query=RSETI+Chitrakoot+Village+Bhanga+Shivrampur"
+           target="_blank">
+            View Location on Google Maps
+        </a>
+    </p>
+</section>
+
+<section id="social">
+    <h2>Connect With Us / हमसे जुड़ें</h2>
+
+    <p>
+        <a href="https://whatsapp.com/channel/0029VaCvJ58AInPqq0zwca24">
+            RSETI Chitrakoot WhatsApp
+        </a>
+    </p>
+
+    <p>
+        <a href="https://whatsapp.com/channel/0029VbCHQiwBvvsm9IMciH2N">
+            Rural Business Help Group
+        </a>
+    </p>
+
+    <p>
+        <a href="https://www.facebook.com/share/1F8bT8u6bp/">
+            Facebook
+        </a>
+    </p>
+
+    <p>
+        <a href="https://www.instagram.com/officialrseti?evlk=OHNhbGNpZnZqODh0">
+            Official RSETI Instagram
+        </a>
+    </p>
+
+    <p>
+        <a href="https://www.instagram.com/rseti_chitrakoot?gwpx=MThtd2RzbGdtenM0ag==">
+            RSETI Chitrakoot Instagram
+        </a>
+    </p>
+
+    <p>
+        <a href="https://t.me/indianbankrseti">
+            Telegram Channel
+        </a>
+    </p>
+
+    <p>
+        <a href="https://youtube.com/@rsetichitrakoot?si=-iHZjiJTbd7jXjo2">
+            YouTube Channel
+        </a>
+    </p>
+</section>
 
     <footer>
         <p>Independent Information Project</p>
